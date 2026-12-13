@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ephemeris-sample-boundary-receipt"
+version = "0.1.0a1"
+description = "FR: Trouver les dates demandées impossibles à encadrer sans extrapoler | EN: Find requested epochs that cannot be bracketed without extrapolation | ES: Encontrar fechas solicitadas que requieren extrapolación"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+ephemeris-sample-boundary-receipt = "ephemeris_sample_boundary_receipt.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["ephemeris_sample_boundary_receipt*"]

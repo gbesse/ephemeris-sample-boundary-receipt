@@ -1,0 +1,14 @@
+{
+  "ticks": [
+    0,
+    4,
+    10
+  ],
+  "queries": [
+    -1,
+    4,
+    7,
+    2
+  ],
+  "max_bracket_ticks": 4
+}

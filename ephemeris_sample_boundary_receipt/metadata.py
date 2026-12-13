@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Trouver les dates demandées impossibles à encadrer sans extrapoler', 'en': 'Find requested epochs that cannot be bracketed without extrapolation', 'es': 'Encontrar fechas solicitadas que requieren extrapolación'}
